@@ -1,0 +1,10 @@
+- Install the Python module:
+  - With `PIP`:
+    - Stable: `python -m pip install discordsdk`
+    - Latest/Development: `python -m pip install git+https://github.com/LennyPhoenix/py-discord-sdk.git`
+  - With `setup.py` (latest):
+    - `git clone https://github.com/LennyPhoenix/py-discord-sdk.git`
+    - `cd py-discord-sdk`
+    - `python -m setup install`
+- Download [Discord Game SDK (2.5.6)](https://dl-game-sdk.discordapp.net/2.5.6/discord_game_sdk.zip).
+- Grab the DLL from `discord_game_sdk.zip` in the `lib` directory and put it in your project's own `lib` directory.
