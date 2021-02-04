@@ -8,3 +8,4 @@ The library is installed with pip, but you will need to download the Discord Gam
 ## Contents
 
 - [Installation](https://github.com/LennyPhoenix/py-discord-sdk/wiki/Installation)
+- [Core](https://github.com/LennyPhoenix/py-discord-sdk/wiki/Core)
